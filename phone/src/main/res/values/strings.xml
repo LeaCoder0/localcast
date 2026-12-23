@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">localcast share</string>
+    <string name="server_name">Name shown on the TV</string>
+    <string name="start_sharing">Start sharing</string>
+    <string name="stop_sharing">Stop sharing</string>
+    <string name="stop">Stop</string>
+    <string name="sharing_at">Sharing at</string>
+    <string name="no_wifi">No Wi-Fi address</string>
+    <string name="shared_folders">Shared folders</string>
+    <string name="add_folder">Add folder</string>
+    <string name="remove">Remove</string>
+    <string name="no_folders">Add a folder to share its videos</string>
+    <string name="battery_title">Battery optimisation is on</string>
+    <string name="battery_body">With the screen off, the phone freezes localcast and the TV can\'t connect. Allow unrestricted battery use so sharing keeps working.</string>
+    <string name="battery_fix">Allow</string>
+    <string name="channel_name">Sharing</string>
+    <string name="notification_title">Sharing videos with localcast</string>
+    <plurals name="video_count">
+        <item quantity="one">%d video</item>
+        <item quantity="other">%d videos</item>
+    </plurals>
+    <plurals name="folder_count">
+        <item quantity="one">%d folder</item>
+        <item quantity="other">%d folders</item>
+    </plurals>
+    <string name="play_on_tv">Play on TV</string>
+    <string name="back">Back</string>
+    <string name="remote_not_sharing">Start sharing first: the TV streams from this phone.</string>
+    <string name="remote_empty">No videos here</string>
+    <string name="playing_on">Playing on %1$s</string>
+    <string name="sending_to">Sending to %1$s…</string>
+    <string name="searching_tvs">Looking for TVs…</string>
+    <string name="no_tvs">No TVs</string>
+    <string name="no_tvs_hint">No TV found. Open localcast on the TV (same Wi-Fi).</string>
+    <string name="play_on_named_tv">Play on %1$s?</string>
+    <string name="play_on_which_tv">Play on which TV?</string>
+    <string name="add_tv_by_ip">TV address (debug)</string>
+    <string name="bad_address">Use host or host:port</string>
+    <string name="no_tv_at">No localcast TV at %1$s</string>
+    <string name="add">Add</string>
+    <string name="play">Play</string>
+    <plurals name="tv_count">
+        <item quantity="one">%d TV</item>
+        <item quantity="other">%d TVs</item>
+    </plurals>
+    <plurals name="item_count">
+        <item quantity="one">%d item</item>
+        <item quantity="other">%d items</item>
+    </plurals>
+</resources>
